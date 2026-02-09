@@ -7,3 +7,9 @@ const potions = [
   "Potion d'endurance",
   "Potion de force",
 ];
+
+console.log("Liste avant suppression :", potions);
+
+potions.pop();
+
+console.log("Liste après suppression :", potions);
